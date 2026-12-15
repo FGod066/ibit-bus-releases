@@ -1,0 +1,14 @@
+{
+    "versionCode":  6,
+    "versionName":  "0.2.1",
+    "apkPath":  "latest/ibit-bus-release.apk",
+    "sha256":  "2ffc3a337798e3b958abffe8db3b2565f03466381d47ffe0804be9d111b4b5d5",
+    "sizeBytes":  39788382,
+    "changelog":  "1. 修复 realme/OPPO 等机型因物理全屏坐标与系统栏高度偏差导致的入口及线路定位偏移\n2. 改用真实手势点击与无惯性慢速拖动，避免 120Hz 高刷屏飞滑越过「班车服务」及误点无效容器\n3. 增强始末站弹窗大字号自动滚动、OCR 分段线路拼合与动态单选圆圈核验\n4. 新增应用窗口优先级与脱敏诊断日志（屏幕/截屏/OCR/前台状态），便于跨机型排错",
+    "mirrors":  [
+                    "https://gh-proxy.com/https://raw.githubusercontent.com/FGod066/ibit-bus-releases/main/",
+                    "https://raw.githubusercontent.com/FGod066/ibit-bus-releases/main/",
+                    "https://cdn.jsdelivr.net/gh/FGod066/ibit-bus-releases@main/",
+                    "https://ghproxy.net/https://raw.githubusercontent.com/FGod066/ibit-bus-releases/main/"
+                ]
+}
